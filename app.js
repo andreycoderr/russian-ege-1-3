@@ -474,7 +474,7 @@
   // ============================================================
   //  CERTIFICATE + EXPORT
   // ============================================================
-  const QUEST_URL = "https://andreycoderr.github.io/russian-ege-1-3/";
+  const QUEST_URL = "https://PROuchitelskaya.github.io/russian-ege-1-3/";
 
   function showCertificate() {
     const earned = earnedStars();
